@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-09-30",
+  "generated": "2026-11-30",
   "kdf": {
     "algorithm": "pbkdf2_hmac_sha256",
     "salt": "apollo-entitlements-v1",
@@ -16,6 +16,7 @@
         "email",
         "morsmal",
         "honorar",
+        "inntak",
         "settings"
       ]
     },
